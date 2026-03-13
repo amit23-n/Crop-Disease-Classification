@@ -8,15 +8,15 @@ Deep learning-based disease classification for crops (pepper, potato, tomato) us
 - **Accuracy**: 95-97%
 - **Model**: MobileNetV2 + Dense layers
 - **Input**: 224×224 RGB images
-- **Data**: 16,000 images (70% train / 15% val / 15% test)
+- **Data**: 70% train / 15% val / 15% test
 
 ---
 
 ## Project Structure
 
 ```
-d:\syngenta
-├── streamlit_app.py                 # Web application (start here)
+Crop-Disease-Classification
+├── app.py                 # Web application (start here)
 ├── plant_disease_classifier.h5      # Trained model
 ├── class_labels.txt                 # 14 disease classes
 ├── requirements.txt                 # Python dependencies
@@ -37,7 +37,9 @@ d:\syngenta
 ### 2. Install
 
 ```bash
-cd d:\syngenta
+git clone Crop-Disease-Classification
+
+cd Crop-Disease-Classification
 
 # Create environment
 python -m venv venv
@@ -52,7 +54,7 @@ pip install -r requirements.txt
 ### 3. Run App
 
 ```bash
-streamlit run streamlit_app.py
+streamlit run app.py
 ```
 
 Opens at: `http://localhost:8501`
@@ -117,16 +119,6 @@ Opens at: `http://localhost:8501`
 - **Cost Savings**: 20-30% reduction in pesticide costs
 - **Yield**: 15-25% crop loss reduction
 - **Scale**: One model → unlimited farms
-
-### Implementation Cost
-- Prediction cost: < $0.01 each
-- ROI: 6-12 months
-- Deployment: Cloud or on-premise
-
-### Revenue Options
-- SaaS: $50-500/month per farm
-- Per-prediction: $0.10-1
-- API licensing: $500-5000/month
 
 ---
 
